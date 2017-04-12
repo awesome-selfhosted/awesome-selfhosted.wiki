@@ -2,7 +2,7 @@
 
 The following are guidelines for the usage of labels within the awesome-selfhosted project.
 
-### Addition
+## Addition
 
 Used to identify PRs and issues which request addition of extra content, to the awesome-selfhosted project.
 
