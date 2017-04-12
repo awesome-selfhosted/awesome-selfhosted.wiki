@@ -20,9 +20,9 @@ Used to identify PRs and issues which request fixes to existing content.
 
 ## Invalid
 
-Used to identify PRs and issues which seek to implement changes or additions which are not valid for this project. This refers to the content as opposed the formatting itself (see needs work label).
+Used to identify PRs and issues which seek to implement changes or additions which are not valid for this project.
 
-## Licenses
+## License List
 
 Used to identify PRs and issues which involve the [licenses section](https://github.com/Kickball/awesome-selfhosted#list-of-licenses).
 
