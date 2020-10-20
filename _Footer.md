@@ -1,3 +1,3 @@
 123456
 789012
-[link](www.baidu.com)
+[link](http://www.baidu.com)
